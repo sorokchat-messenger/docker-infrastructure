@@ -7,9 +7,9 @@ fi
 ARCHIVE_PATH="$1"
 CHECKSUM_PATH="${ARCHIVE_PATH}.sha256"
 PGHOST="${PGHOST:-localhost}"
-PGPORT="${PGPORT:-5432}"
+PGPORT="${PGPORT:-5433}"
 PGDATABASE="${PGDATABASE:-sorokchat}"
-PGUSER="${PGUSER:-sorokchat_user}"
+PGUSER="${PGUSER:-sorokchat}"
 if [[ ! -f "${ARCHIVE_PATH}" ]]; then
   echo "[ERROR] Файл резервної копії не знайдено: ${ARCHIVE_PATH}" >&2
   exit 1
